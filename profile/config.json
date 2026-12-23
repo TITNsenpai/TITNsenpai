@@ -1,0 +1,81 @@
+{
+  "username": "TITNsenpai",
+  "name": "TITN",
+  "role": "3D CGI / VFX / Motion Graphics artist & AI builder",
+  "location": "Hossam Mamdouh · EGYPT",
+  "photo": "profile/assets/photo.jpg",
+
+  "about": [
+    {
+      "message": "uns v2.3.0: Windows native, Android & TV Quran app",
+      "date": "2026-12-23"
+    },
+    {
+      "message": "search-first v13.3.0: zero-dep MCP + hook router",
+      "date": "2026-12-15"
+    },
+    {
+      "message": "Created search-first repo (BM25 + L2 skill vault)",
+      "date": "2026-12-07"
+    },
+    {
+      "message": "Launched uns open-source Quran companion repo",
+      "date": "2026-11-20"
+    },
+    {
+      "message": "Joined GitHub as TITNsenpai (3D CGI / VFX & AI)",
+      "date": "2022-09-05"
+    }
+  ],
+
+  "stack": [
+    "Blender",
+    "Houdini",
+    "After Effects",
+    "Unreal Engine",
+    "Python",
+    "Node.js",
+    "Rust",
+    "JavaScript",
+    "Tauri",
+    "WebGL",
+    "Android",
+    "MCP",
+    "HTML5",
+    "CSS",
+    "Git",
+    "GitHub"
+  ],
+
+  "projects": [
+    {
+      "name": "uns",
+      "url": "https://github.com/TITNsenpai/uns",
+      "description": "Free, open-source Quran companion with Liquid Glass UI for Windows, Android & TV.",
+      "language": "Rust",
+      "tags": ["Tauri", "Android", "WebGL2"]
+    },
+    {
+      "name": "search-first",
+      "url": "https://github.com/TITNsenpai/search-first",
+      "description": "Zero-dependency MCP + hook router & skill vault cutting AI agent token bloat.",
+      "language": "JavaScript",
+      "tags": ["MCP", "AI Agents", "Node.js"]
+    }
+  ],
+
+  "links": {
+    "x": "https://x.com/titn_mw",
+    "youtube": "https://www.youtube.com/@titn.mw2",
+    "github": "https://github.com/TITNsenpai",
+    "email": "mailto:TITNsenpai@users.noreply.github.com"
+  },
+
+  "support": [
+    { "method": "Vodafone Cash", "network": "Egypt", "details": "01023662469" },
+    { "method": "InstaPay", "network": "Egypt", "details": "ipn.eg/S/titn.mw1/instapay/261qia", "url": "https://ipn.eg/S/titn.mw1/instapay/261qia" },
+    { "method": "USDT", "network": "BEP20", "details": "0xc06a83bdc96a836441de5bd10a61937e120c2e6e" },
+    { "method": "ETH", "network": "Ethereum", "details": "0xc06a83bdc96a836441de5bd10a61937e120c2e6e" },
+    { "method": "BTC", "network": "Bitcoin", "details": "bc1pmzuefw2z5jx9xmmnu696tmtfr4nu9yvvedsvtasfd78wj35m3r8sg8f3ds" }
+  ]
+}
