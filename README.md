@@ -3,20 +3,20 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" alt="About — recent work as a git log node graph" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" alt="About — recent work as a git log graph" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Stack — 16 tools wired as a node graph" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Stack — 16 tools" width="100%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 20 commits, 0 PRs, 0 issues, 3 stars, 3 repos" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — JavaScript 46.0%, Rust 38.2%, CSS 8.6%, HTML 5.5%, other 1.7%" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 28 commits, 0 PRs, 0 issues, 4 stars, 3 repos" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — JavaScript 47.0%, Rust 37.5%, CSS 8.4%, HTML 5.4%, other 1.7%" width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 23 total, current streak 1 day, longest 1 day" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 32 total, current streak 1 day, longest 1 day" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -29,10 +29,11 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/titn_mw"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-x-light.svg"><img src="profile/cards/link-x-dark.svg" alt="X (@titn_mw) — https://x.com/titn_mw" width="23%"></picture></a>
-  <a href="https://www.youtube.com/@titn.mw2"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-youtube-light.svg"><img src="profile/cards/link-youtube-dark.svg" alt="YouTube (@titn.mw2) — https://www.youtube.com/@titn.mw2" width="23%"></picture></a>
-  <a href="https://github.com/TITNsenpai"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-dark.svg" alt="GitHub — https://github.com/TITNsenpai" width="23%"></picture></a>
-  <a href="mailto:TITNsenpai@users.noreply.github.com"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg"><img src="profile/cards/link-email-dark.svg" alt="Email — mailto:TITNsenpai@users.noreply.github.com" width="23%"></picture></a>
+  <a href="https://www.behance.net/titn110"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-behance-light.svg"><img src="profile/cards/link-behance-dark.svg" alt="Behance — https://www.behance.net/titn110" width="19%"></picture></a>
+  <a href="https://x.com/titn_mw"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-x-light.svg"><img src="profile/cards/link-x-dark.svg" alt="X (@titn_mw) — https://x.com/titn_mw" width="19%"></picture></a>
+  <a href="https://www.youtube.com/@titn.mw2"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-youtube-light.svg"><img src="profile/cards/link-youtube-dark.svg" alt="YouTube (@titn.mw2) — https://www.youtube.com/@titn.mw2" width="19%"></picture></a>
+  <a href="https://github.com/TITNsenpai"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-dark.svg" alt="GitHub — https://github.com/TITNsenpai" width="19%"></picture></a>
+  <a href="mailto:TITNsenpai@users.noreply.github.com"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg"><img src="profile/cards/link-email-dark.svg" alt="Email — mailto:TITNsenpai@users.noreply.github.com" width="19%"></picture></a>
 </p>
 
 <p align="center">
