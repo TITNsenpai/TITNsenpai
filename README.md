@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 75 commits, 0 PRs, 0 issues, 4 stars, 3 repos" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — JavaScript 48.6%, Rust 26.8%, Kotlin 13.3%, CSS 6.1%, other 5.2%" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 78 commits, 0 PRs, 0 issues, 4 stars, 3 repos" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — JavaScript 49.3%, Rust 26.4%, Kotlin 13.1%, CSS 6.1%, other 5.1%" width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 78 total, current streak 6 days, longest 6 days" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 81 total, current streak 1 day, longest 6 days" width="100%"></picture>
 </p>
 
 <p align="center">
